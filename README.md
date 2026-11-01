@@ -94,22 +94,18 @@ flowchart LR
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ayaan-22/SentinalScan">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayaan-22&repo=SentinalScan&theme=tokyonight&hide_border=true" alt="SentinalScan"/>
-</a>
+<h3><a href="https://github.com/Ayaan-22/SentinalScan">🛡️ SentinalScan</a></h3>
 
-🛡️ **Async vulnerability & port scanner.** FastAPI + React, banner grabbing, CVE matching, automated risk scoring, Redis pub/sub live scan logs.
+**Async vulnerability & port scanner.** FastAPI + React, banner grabbing, CVE matching, automated risk scoring, Redis pub/sub live scan logs.
 
 `Python` `FastAPI` `React` `Redis` `Async I/O`
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ayaan-22/NetScope">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayaan-22&repo=NetScope&theme=tokyonight&hide_border=true" alt="NetScope"/>
-</a>
+<h3><a href="https://github.com/Ayaan-22/NetScope">🌐 NetScope</a></h3>
 
-🌐 **Async network scanner with a full scoring pipeline.** CVSS v3.1 risk scoring, 53 automated tests, audited across 4 development phases.
+**Async network scanner with a full scoring pipeline.** CVSS v3.1 risk scoring, 53 automated tests, audited across 4 development phases.
 
 `Python` `Async I/O` `CVSS v3.1` `Pytest`
 
@@ -118,22 +114,18 @@ flowchart LR
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ayaan-22/VIPER">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayaan-22&repo=VIPER&theme=tokyonight&hide_border=true" alt="VIPER"/>
-</a>
+<h3><a href="https://github.com/Ayaan-22/VIPER">🐍 VIPER</a></h3>
 
-🐍 **Network Intrusion Detection System.** Live packet capture and inspection with statistical anomaly detection using Welford's online algorithm.
+**Network Intrusion Detection System.** Live packet capture and inspection with statistical anomaly detection using Welford's online algorithm.
 
 `Python` `Scapy` `Anomaly Detection`
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ayaan-22/CryptoWarden">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayaan-22&repo=CryptoWarden&theme=tokyonight&hide_border=true" alt="CryptoWarden"/>
-</a>
+<h3><a href="https://github.com/Ayaan-22/CryptoWarden">🧬 CryptoWarden</a></h3>
 
-🧬 **Behavior-driven ransomware detection.** Shannon entropy analysis flags encryption-like file activity in real time, with simulation for testing.
+**Behavior-driven ransomware detection.** Shannon entropy analysis flags encryption-like file activity in real time, with simulation for testing.
 
 `Python` `Entropy Analysis` `File Monitoring`
 
@@ -142,22 +134,18 @@ flowchart LR
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ayaan-22/CustomForge-supabase">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayaan-22&repo=CustomForge-supabase&theme=tokyonight&hide_border=true" alt="CustomForge"/>
-</a>
+<h3><a href="https://github.com/Ayaan-22/CustomForge-supabase">🛒 CustomForge</a></h3>
 
-🛒 **Secure full-stack e-commerce platform.** Auth/authorization, hardened API design, admin dashboard, MERN with Supabase/PostgreSQL.
+**Secure full-stack e-commerce platform.** Auth/authorization, hardened API design, admin dashboard, MERN with Supabase/PostgreSQL.
 
 `React` `Node.js` `Supabase` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ayaan-22/MetroMind-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayaan-22&repo=MetroMind-AI&theme=tokyonight&hide_border=true" alt="MetroMind AI"/>
-</a>
+<h3><a href="https://github.com/Ayaan-22/MetroMind-AI">🚇 MetroMind AI</a></h3>
 
-🚇 **Smart city route optimizer.** 8 classical pathfinding algorithms plus a Q-Learning agent for adaptive routing.
+**Smart city route optimizer.** 8 classical pathfinding algorithms plus a Q-Learning agent for adaptive routing.
 
 `Python` `Reinforcement Learning` `Pathfinding`
 
@@ -166,11 +154,9 @@ flowchart LR
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ayaan-22/PlagiarismAI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayaan-22&repo=PlagiarismAI&theme=tokyonight&hide_border=true" alt="PlagiarismAI"/>
-</a>
+<h3><a href="https://github.com/Ayaan-22/PlagiarismAI">🧠 PlagiarismAI</a></h3>
 
-🧠 **AI-assisted similarity and plagiarism detection.** Threat-modeled and security-audited with STRIDE, DREAD, and PASTA.
+**AI-assisted similarity and plagiarism detection.** Threat-modeled and security-audited with STRIDE, DREAD, and PASTA.
 
 `Python` `NLP` `Text Similarity`
 
@@ -241,9 +227,6 @@ flowchart LR
 ## 📊 &nbsp;GitHub Stats
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ayaan-22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayaan-22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Ayaan-22&theme=tokyonight&hide_border=true&background=0f0c29" alt="Streak stats"/>
 
