@@ -179,6 +179,8 @@ flowchart TD
 
 `Python` `Async I/O` `CVSS` `Pytest`
 
+[![Live Site](https://img.shields.io/badge/Live%20Site-Visit-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://ayaan-22.github.io/NetScope/)
+
 </td>
 </tr>
 <tr>
@@ -210,6 +212,8 @@ flowchart TD
 
 `Python` `Entropy Analysis` `File Monitoring`
 
+[![Live Site](https://img.shields.io/badge/Live%20Site-Visit-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://ayaan-22.github.io/CryptoWarden/)
+
 </td>
 </tr>
 <tr>
@@ -240,6 +244,8 @@ flowchart TD
 - Reinforcement learning implementation.
 
 `Python` `Q-Learning` `AI` `Algorithms`
+
+[![Live Site](https://img.shields.io/badge/Live%20Site-Visit-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://ayaan-22.github.io/MetroMind-AI/)
 
 </td>
 </tr>
@@ -435,7 +441,7 @@ I'm always open to connecting with security professionals, engineers, researcher
 <a href="mailto:ayaan120913w@gmail.com">
 <img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail"/>
 </a>
-<a href="https://www.linkedin.com/in/ayaan-irfan-819416227">
+<a href="https://www.linkedin.com/in/ayaan-irfan-819416227/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
