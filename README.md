@@ -435,7 +435,7 @@ I'm always open to connecting with security professionals, engineers, researcher
 <a href="mailto:ayaan120913w@gmail.com">
 <img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail"/>
 </a>
-<a href="https://www.linkedin.com/in/ayaan-irfan">
+<a href="https://www.linkedin.com/in/ayaan-irfan-819416227">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
